@@ -1,0 +1,3 @@
+ScholarMind is a Knowledge Graph construction tool that utilizes LLMs reasoning and speed to generate scientific terminologies and their interrelations based on a given scientific topic input. Augmented by responsive Graph visual, User can easily inspect scientific terms and their dependencies. Allowing the user to see the full picture and track knowledge paths.
+
+Along with Knowledge Graph, ScholarMind includes a RAG system that folds thousands of scientific papers and journals. With the feature of allowing the user to add their custom files as a knowledge. Allowing the user to define their knowledge reference and track their information.
